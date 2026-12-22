@@ -56,8 +56,8 @@
     "score_breakdown": {
       "withdrawal": 20,
       "crypto": 15,
-      "profit": 30,
       "pk_payment": 20,
+      "profit": 30,
       "deposit": 20
     },
     "combination_bonuses": [
@@ -142,13 +142,13 @@
         "text": "The Table Awaits Why Players Choose GLBET9 Advanced Security Fast AUD Payouts 24/7 Live Support Frequently Asked Questions What We Hold To After Dark Play Within Limits Independent Voices Know When to Rest Dis"
       }
     ],
-    "content_hash": "a1a0a5108c0aa2338673a5c0acc58a38c5bb1b81c2225413a3f13cf8057d079c",
+    "content_hash": "5513a74c7a01a2a385ed0bc81baf37ce2667aef9efa69f5fd039bba2dc9c6642",
     "content_length": 103564,
     "title": "GLBET9 â The Table Awaits",
-    "scanned_at": "2026-12-21T10:18:02+00:00",
+    "scanned_at": "2026-12-22T10:00:44+00:00",
     "gemini_analyzed": false,
     "gemini_status": "",
-    "gemini_content_hash": "a1a0a5108c0aa2338673a5c0acc58a38c5bb1b81c2225413a3f13cf8057d079c",
+    "gemini_content_hash": "5513a74c7a01a2a385ed0bc81baf37ce2667aef9efa69f5fd039bba2dc9c6642",
     "gemini_error": "Gemini HTTP 404: {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\n    \"status\": \"NOT_FOUND\"\n  }\n}\n"
   }
 ]
