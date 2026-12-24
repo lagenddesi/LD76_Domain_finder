@@ -2031,9 +2031,9 @@
       "content_changed": false
     }
   },
-  "last_scan_started_at": "2026-12-23T09:39:38+00:00",
-  "last_scan_finished_at": "2026-12-23T09:48:55+00:00",
-  "last_scan_domains": 200,
-  "last_scan_strong_candidates": 1,
+  "last_scan_started_at": "2026-12-24T09:55:34+00:00",
+  "last_scan_finished_at": "2026-12-24T09:55:35+00:00",
+  "last_scan_domains": 0,
+  "last_scan_strong_candidates": 0,
   "last_scan_gemini_enabled": true
 }
